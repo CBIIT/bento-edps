@@ -1,0 +1,262 @@
+Nodes: {}
+Relationships: {}
+PropDefinitions:
+  crdc_study_names:
+    Desc: Official list of CTEP disease terms
+    Ext: 'true'
+    Term:
+      - Origin: CTEP_SDC
+        Definition: Official list of CTEP disease terms
+        Code: CRDC0010
+        Version: '1'
+        Value: Official list of CTEP disease terms
+    Enum:
+      - AIDS-related cervical cancer
+      - AIDS-related HPV infections
+      - AIDS-related anal cancer
+      - AIDS-related HPV-related cancer, NOS
+      - AIDS-related Kaposi sarcoma
+      - AIDS-related Hodgkin lymphoma
+      - AIDS-related primary CNS lymphoma
+      - AIDS-related Non-Hodgkin lymphoma
+      - HIV test positive
+      - Diffuse infiltrative lymphocytosis syndrome
+      - AIDS-related complications
+      - Bone cancer, NOS
+      - Chondrosarcoma
+      - Ewing sarcoma/Peripheral primitive neuroectodermal tumor
+      - Osteosarcoma
+      - Ductal carcinoma in situ
+      - Lobular carcinoma in situ
+      - Invasive breast carcinoma
+      - Inflammatory breast carcinoma
+      - Cystosarcoma phylloides of the breast
+      - Breast cancer, NOS
+      - Anaplastic astrocytoma
+      - Diffuse brainstem glioma
+      - High-grade astrocytoma, NOS
+      - Glioblastoma multiforme
+      - Low-grade astrocytoma, NOS
+      - Fibrillary astrocytoma
+      - Pilocytic astrocytoma
+      - Choroid plexus carcinoma
+      - CNS primary tumor, NOS
+      - Pineal parenchymal tumor
+      - Medulloblastoma
+      - Supratentorial primitive neuroectodermal tumor
+      - Atypical teratoid/rhabdoid tumor
+      - Ependymoma, NOS
+      - Germinoma of CNS
+      - Nongerminomatous germ cell tumor of the CNS
+      - Meningioma, NOS
+      - Anaplastic oligodendroglioma
+      - Oligodendroglioma, NOS
+      - Craniopharyngioma
+      - Pituitary gland cancer, NOS
+      - CNS-excluded nervous system cancer, NOS
+      - Neuroblastoma
+      - Neurofibromatosis
+      - Adrenocortical carcinoma, NOS
+      - Endocrine cancer, NOS
+      - Carcinoid tumor
+      - Islet cell tumors of the pancreas
+      - Pheochromocytoma (adrenal)
+      - Small cell carcinoma (extrapulmonary)
+      - Neuroendocrine cancer, NOS
+      - Parathyroid cancer, NOS
+      - Anaplastic thyroid carcinoma
+      - Follicular thyroid carcinoma
+      - Medullary thyroid carcinoma
+      - Papillary thyroid carcinoma
+      - Thyroid cancer, NOS
+      - Hurthle cell neoplasm (thyroid)
+      - Malignant eye cancer, NOS
+      - Retinoblastoma
+      - Anal cancer, NOS
+      - Squamous cell carcinoma of the anus
+      - Adenocarcinoma of the colon
+      - Colorectal cancer, NOS
+      - Adenocarcinoma of the rectum
+      - Adenocarcinoma of the stomach
+      - Gastric cancer, NOS
+      - Adenocarcinoma of the esophagus
+      - Esophageal cancer, NOS
+      - Squamous cell carcinoma of the esophagus
+      - Adenocarcinoma of the gastroesophageal junction
+      - Gastrointestinal cancer, NOS
+      - Cholangiocarcinoma, intrahepatic and extrahepatic bile ducts (adenocarcinoma)
+      - Gall bladder carcinoma (adenocarcinoma)
+      - Liver and hepatobiliary cancer, NOS
+      - Hepatoblastoma
+      - Hepatocellular carcinoma
+      - Pancreatic cancer (excluding Islets), NOS
+      - Adenocarcinoma of the pancreas
+      - Cystadenocarcinoma of the pancreas
+      - Adenocarcinoma of the small intestine
+      - Small intestine cancer, NOS
+      - Extragonadal germ cell tumors, NOS
+      - Germ cell cancer, NOS
+      - Ovarian nondysgerminomatous germ cell tumor, NOS
+      - Ovarian dysgerminoma
+      - Testicular nonseminomatous germ cell tumor, NOS
+      - Testicular seminoma
+      - Head and neck cancer, NOS
+      - Head and neck precancerous condition
+      - Laryngeal squamous cell carcinoma
+      - Lip and oral cavity squamous cell carcinoma
+      - Pharyngeal (including Hypopharyngeal and Oropharyngeal) squamous cell carcinoma
+      - Head and neck squamous cell carcinoma, NOS
+      - Nasopharyngeal carcinoma
+      - Salivary gland cancer
+      - Hematopoietic malignancy, NOS
+      - Langerhans cell histiocytosis
+      - Systemic mastocytosis, NOS
+      - Acute lymphoblastic leukemia, NOS
+      - Precursor B-lymphoblastic leukemia (B-precursor ALL)
+      - Precursor T-lymphoblastic leukemia (T-cell ALL)
+      - Acute myeloid leukemia, NOS
+      - Acute promyelocytic leukemia
+      - Treatment related acute myeloid leukemia
+      - Adult T-cell leukemia/lymphoma
+      - Chronic lymphocytic leukemia, NOS
+      - Hairy cell leukemia
+      - Prolymphocytic leukemia (B or T-cell)
+      - T-cell large granular lymphocytic leukemia
+      - Chronic myelogenous leukemia, Philadelphia chromosome positive
+      - Essential thrombocythemia
+      - Chronic idiopathic myelofibrosis
+      - Polycythemia vera
+      - Chronic eosinophilic leukemia/hypereosinophilic syndrome
+      - Leukemia, NOS
+      - Myelodysplastic syndrome, NOS
+      - Chronic myelomonocytic leukemia
+      - Juvenile myelomonocytic leukemia
+      - Lymphomatoid granulomatosis
+      - Hodgkin lymphoma nodular lymphocyte predominant type, NOS
+      - Hodgkin lymphoma, NOS
+      - Hodgkin lymphoma-like post-transplant lymphoproliferative disorder
+      - Lymphoma, NOS
+      - Small lymphocytic lymphoma, NOS
+      - Burkitt lymphoma/leukemia
+      - Primary CNS lymphoma
+      - Cutaneous T-cell lymphoma/Sezary syndrome
+      - Diffuse large B-cell lymphoma
+      - Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue
+        (MALT-lymphoma)
+      - Follicular lymphoma
+      - Mantle cell lymphoma
+      - Cutaneous T-cell lymphoma/Mycosis fungoides
+      - Nodal marginal zone B-cell lymphoma
+      - Non-Hodgkin lymphoma, NOS
+      - Peripheral T-cell lymphoma, NOS
+      - Precursor B-lymphoblastic lymphoma
+      - Precursor T-lymphoblastic lymphoma
+      - Mediastinal (thymic) large B-cell lymphoma
+      - Lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia)
+      - Non-Hodgkin lymphoma, aggressive, NOS
+      - Extranodal NK/T-cell lymphoma, nasal type
+      - Non-Hodgkin lymphoma, indolent, NOS
+      - Primary effusion lymphoma
+      - 'Anaplastic large-cell lymphoma, primary cutaneous type '
+      - Anaplastic large-cell lymphoma, primary systemic type
+      - Post-transplant lymphoproliferative disorder (Monoclonal), NOS
+      - Post-transplant lymphoproliferative disorder (Polyclonal), NOS
+      - Monoclonal gammopathy of undetermined significance (MGUS)
+      - Myeloma, NOS
+      - Solitary plasmacytoma
+      - Graft versus host disease, acute
+      - Amyloidosis
+      - Graft versus host disease, chronic
+      - Immune disorder, NOS
+      - Immunosuppression disorders
+      - Lymphocytic interstitial pneumonitis
+      - Lymphoadenopathy with polyclonal hypergammaglobulinemia
+      - Clear cell sarcoma of the kidney
+      - Kidney cancer, NOS
+      - Renal cell carcinoma, clear cell adenocarcinoma
+      - Papillary renal cell carcinoma
+      - Renal cell carcinoma, NOS
+      - Collecting duct renal cancer
+      - Renal cell carcinoma with sarcomatoid features
+      - Rhabdoid tumor of the kidney
+      - Wilms tumor (Nephroblastoma)
+      - Lung cancer, NOS
+      - Thymoma
+      - Mesothelioma
+      - Lung adenocarcinoma
+      - Squamous cell lung carcinoma
+      - Non-small cell lung cancer, NOS
+      - Bronchioloalveolar carcinoma
+      - Lung adenocarcinoma with bronchioloalveolar features
+      - Small cell lung cancer
+      - Adenocarcinoma, NOS
+      - Carcinoma, NOS
+      - Leptomeningeal metastases, NOS
+      - Malignant ascites, NOS
+      - Pleural effusion, NOS
+      - Metastases to bone, NOS
+      - Metastases to liver, NOS
+      - Metastases to lung, NOS
+      - Metastases to skin, NOS
+      - Metastases to peritoneum, NOS
+      - Metastases to brain parenchyma, NOS
+      - Miscellaneous neoplasm, NOS
+      - Solid tumor, NOS
+      - Vascular tumor, NOS
+      - Non-neoplastic disorder, NOS
+      - 'Healthy Participant '
+      - 'High Risk Participant '
+      - Adenocarcinoma of the cervix
+      - Cervical cancer, NOS
+      - Squamous cervical cancer
+      - Cervical intraepithelial neoplasia (CIN)
+      - Female reproductive system cancer, NOS
+      - Gestational trophoblastic disease
+      - Fallopian tube carcinoma
+      - Primary peritoneal carcinoma
+      - Ovarian epithelial cancer
+      - Ovarian tumors of low malignant potential
+      - Ovarian cancer, NOS
+      - Ovarian stromal cancer
+      - Carcinosarcoma of the uterus
+      - Endometrioid endometrial adenocarcinoma
+      - Serous endometrial adenocarcinoma
+      - Leiomyosarcoma of the uterus
+      - Uterine cancer, NOS
+      - Endometrial stromal sarcoma
+      - Vaginal cancer, NOS
+      - Vaginal intraepithelial neoplasia (VIN)
+      - Vulvar cancer, NOS
+      - Male reproductive system cancer, NOS
+      - Penile cancer, NOS
+      - Penile squamous carcinoma (epidermoid)
+      - Penile adenocarcinoma
+      - Prostate cancer, NOS
+      - Prostate intraepithelial neoplasia (PIN)
+      - Testicular cancer (excluding germ cell or trophoblastic cancer)
+      - Basal cell carcinoma
+      - Melanoma
+      - Merkel cell tumor
+      - Skin cancer, NOS
+      - Squamous cell carcinoma of the skin
+      - Alveolar soft part sarcoma
+      - Fibrosarcoma (excluding infantile fibrosarcoma)
+      - Leiomyosarcoma (excluding uterine leiomyosarcoma)
+      - Liposarcoma
+      - Malignant fibrous histiocytoma
+      - Malignant peripheral nerve sheath tumor
+      - Non-Rhabdomyosarcoma soft tissue sarcoma, NOS
+      - Synovial sarcoma
+      - Gastrointestinal stromal tumor
+      - Dermatofibrosarcoma
+      - Desmoplastic small round cell tumor
+      - Infantile fibrosarcoma (congenital fibrosarcoma)
+      - Clear cell sarcoma/Malignant melanoma of soft parts (excluding Clear cell
+        sarcoma of the kidney)
+      - Plexiform neurofibroma
+      - Rhabdomyosarcoma, NOS
+      - Alveolar rhabdomyosarcoma
+      - Embryonal rhabdomyosarcoma
+      - Soft tissue neoplasm, NOS
+      - Transitional cell carcinoma of the urothelial tract
+      - Urothelial tract/bladder cancer, NOS
