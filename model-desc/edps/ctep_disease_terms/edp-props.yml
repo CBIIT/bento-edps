@@ -1,7 +1,7 @@
 Nodes: {}
 Relationships: {}
 PropDefinitions:
-  crdc_study_names:
+  ctep_disease_term:
     Desc: Official list of CTEP disease terms
     Ext: 'true'
     Term:
