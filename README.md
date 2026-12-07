@@ -48,10 +48,12 @@ bento-edps/
 |:-------------------|:--------|:--------|:----------------------------------|:--------------------------|
 | `uberon_valueset_reference`| CRDC | CRDC001 | UBERON human anatomy terms (and codes) | N/A (direct MDB ingestion) |
 | `obib_terms_valueset`  | CRDC   | CRDC0002  | Standardized permissible values (from OBIB) describing biological specimens   | edps/obib_terms_valueset/terms.yml |
+| `icdo_terms_valueset` | CRDC | CRDC0003 | Disease Codes from ICDO including ICD-9 and ICD-10 represented as disease processes linked to anatomical locations, process profiles, etiological causes, and output phenotypes. |  |
 | `qa_test_valueset`  | CRDC   | CRDC0005  | QA-only test EDP for DATATEAM-595 pipeline verification (not for production)   | `/edps/qa_test_valueset/terms.yml`  |
 | `qa_auto_register_valueset`  | CRDC   | CRDC0007  | QA-only EDP for auto-register from bento-edps into MDB (not for production)   | `/edps/qa_auto_register_valueset/terms.yml`  |
 | `crdc_study_names` | CRDC | CRDC0008 | Official Study names and abbreviaations for CRDC submissions | `/edps/crdc_study_names/terms.yml` |
 | `qa_dedupe_valueset`  | CRDC   | CRDC0099  | QA-only EDP for DATATEAM-789 value_set reuse after auto-register (not for production)   | `/edps/qa_dedupe_valueset/terms.yml`  |
+| `ctep_disease_terms` | CRDC | CRDC0010 | Official list of CTEP disease terms from CTEP SDC mapped to MedDRA | `edps/ctep_disease_terms/terms.yml` |
 *(Add a row here each time a new EDP is introduced.)*
 
 ## EDP definition format

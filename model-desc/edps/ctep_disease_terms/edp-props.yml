@@ -3,9 +3,9 @@ Relationships: {}
 PropDefinitions:
   ctep_disease_terms:
     Desc: Official list of CTEP disease terms
-    Ext: 'true'
+    Ext: true
     Term:
-      - Origin: CTEP_SDC
+      - Origin: CRDC
         Definition: Official list of CTEP disease terms
         Code: CRDC0010
         Version: '1'
@@ -157,7 +157,7 @@ PropDefinitions:
       - Extranodal NK/T-cell lymphoma, nasal type
       - Non-Hodgkin lymphoma, indolent, NOS
       - Primary effusion lymphoma
-      - 'Anaplastic large-cell lymphoma, primary cutaneous type '
+      - Anaplastic large-cell lymphoma, primary cutaneous type
       - Anaplastic large-cell lymphoma, primary systemic type
       - Post-transplant lymphoproliferative disorder (Monoclonal), NOS
       - Post-transplant lymphoproliferative disorder (Polyclonal), NOS
@@ -204,8 +204,8 @@ PropDefinitions:
       - Solid tumor, NOS
       - Vascular tumor, NOS
       - Non-neoplastic disorder, NOS
-      - 'Healthy Participant '
-      - 'High Risk Participant '
+      - Healthy Participant
+      - High Risk Participant
       - Adenocarcinoma of the cervix
       - Cervical cancer, NOS
       - Squamous cervical cancer
