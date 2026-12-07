@@ -52,6 +52,8 @@ bento-edps/
 | `qa_auto_register_valueset`  | CRDC   | CRDC0007  | QA-only EDP for auto-register from bento-edps into MDB (not for production)   | `/edps/qa_auto_register_valueset/terms.yml`  |
 | `crdc_study_names` | CRDC | CRDC0008 | Official Study names and abbreviaations for CRDC submissions | `/edps/crdc_study_names/terms.yml` |
 | `qa_dedupe_valueset`  | CRDC   | CRDC0099  | QA-only EDP for DATATEAM-789 value_set reuse after auto-register (not for production)   | `/edps/qa_dedupe_valueset/terms.yml`  |
+| `sample_type` | CRDC | CRDC0004 | Sample type values using OBI/OBIB terms and caDSR null values | `/edps/sample_type/terms.yml` |
+| `experimental_strategy` | CRDC | CRDC0006 | Experimental strategies and data subtypes with caDSR null values | `/edps/experimental_strategy/terms.yml` |
 *(Add a row here each time a new EDP is introduced.)*
 
 ## EDP definition format

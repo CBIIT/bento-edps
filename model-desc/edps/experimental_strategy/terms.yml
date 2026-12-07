@@ -1,0 +1,144 @@
+Terms:
+  DNA Sequencing:
+    Origin: CRDC
+    Version: "1"
+    Value: DNA Sequencing
+  Immunofluorescence:
+    Origin: CRDC
+    Version: "1"
+    Value: Immunofluorescence
+  LC-MS/MS:
+    Origin: CRDC
+    Version: "1"
+    Value: LC-MS/MS
+  Methylation Analysis:
+    Origin: CRDC
+    Version: "1"
+    Value: Methylation Analysis
+  Multigene Expression Assay:
+    Origin: CRDC
+    Version: "1"
+    Value: Multigene Expression Assay
+  Pathology:
+    Origin: CRDC
+    Version: "1"
+    Value: Pathology
+  Quantitative Immunofluorescence:
+    Origin: CRDC
+    Version: "1"
+    Value: Quantitative Immunofluorescence
+  Radiology:
+    Origin: CRDC
+    Version: "1"
+    Value: Radiology
+  RNA Sequencing:
+    Origin: CRDC
+    Version: "1"
+    Value: RNA Sequencing
+  Physicochemical Characterization:
+    Origin: CRDC
+    Version: "1"
+    Value: Physicochemical Characterization
+  In Vitro/In Vivo/Ex Vivo Biological Assays:
+    Origin: CRDC
+    Version: "1"
+    Value: In Vitro/In Vivo/Ex Vivo Biological Assays
+  In Vitro/In Vivo/Ex Vivo Imaging:
+    Origin: CRDC
+    Version: "1"
+    Value: In Vitro/In Vivo/Ex Vivo Imaging
+  Pharmacokinetics and Biodistribution:
+    Origin: CRDC
+    Version: "1"
+    Value: Pharmacokinetics and Biodistribution
+  Drug Release and Kinetics:
+    Origin: CRDC
+    Version: "1"
+    Value: Drug Release and Kinetics
+  Immunological Assays:
+    Origin: CRDC
+    Version: "1"
+    Value: Immunological Assays
+  Histology and Pathology Analysis:
+    Origin: CRDC
+    Version: "1"
+    Value: Histology and Pathology Analysis
+  Molecular and Protein Analysis:
+    Origin: CRDC
+    Version: "1"
+    Value: Molecular and Protein Analysis
+  Censored:
+    Origin: caDSR
+    Code: "15326569"
+    Version: "1.00"
+    Value: Censored
+  Insufficient Quantity:
+    Origin: caDSR
+    Code: "16478065"
+    Version: "1.00"
+    Value: Insufficient Quantity
+  Not Allowed To Collect:
+    Origin: caDSR
+    Code: "6662191"
+    Version: "1.00"
+    Value: Not Allowed To Collect
+  Not Applicable:
+    Origin: caDSR
+    Code: "2581003"
+    Version: "1.00"
+    Value: Not Applicable
+  Not Asked:
+    Origin: caDSR
+    Code: "16478066"
+    Version: "1.00"
+    Value: Not Asked
+  Not Assessed:
+    Origin: caDSR
+    Code: "2559594"
+    Version: "1.00"
+    Value: Not Assessed
+  Not Available:
+    Origin: caDSR
+    Code: "5828000"
+    Version: "1.00"
+    Value: Not Available
+  Not Evaluable:
+    Origin: caDSR
+    Code: "2568256"
+    Version: "1.00"
+    Value: Not Evaluable
+  Not Otherwise Specified:
+    Origin: caDSR
+    Code: "2570934"
+    Version: "1.00"
+    Value: Not Otherwise Specified
+  Not Reported:
+    Origin: caDSR
+    Code: "2572231"
+    Version: "1.00"
+    Value: Not Reported
+  Not Specified:
+    Origin: caDSR
+    Code: "2573360"
+    Version: "1.00"
+    Value: Not Specified
+  Response Declined:
+    Origin: caDSR
+    Code: "2577233"
+    Version: "1.00"
+    Value: Response Declined
+  Technical Problem:
+    Origin: caDSR
+    Code: "2838546"
+    Version: "1.00"
+    Value: Technical Problem
+  Temporarily Unavailable:
+    Origin: caDSR
+    Code: "16089628"
+    Version: "1.00"
+    Value: Temporarily Unavailable
+  Unknown:
+    Origin: caDSR
+    Code: "2560405"
+    Version: "1.00"
+    Value: Unknown

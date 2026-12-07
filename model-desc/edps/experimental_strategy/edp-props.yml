@@ -1,0 +1,45 @@
+Nodes: {}
+Relationships: {}
+PropDefinitions:
+  experimental_strategy:
+    Desc: Experimental strategies and data subtypes used for a study, including caDSR null values.
+    Ext: true
+    Term:
+    - Origin: CRDC
+      Definition: Experimental strategies and data subtypes used for a study, including caDSR null values.
+      Code: "CRDC0006"
+      Version: "1"
+      Value: Experimental Strategy and Data Subtypes
+    Enum:
+    - DNA Sequencing
+    - Immunofluorescence
+    - LC-MS/MS
+    - Methylation Analysis
+    - Multigene Expression Assay
+    - Pathology
+    - Quantitative Immunofluorescence
+    - Radiology
+    - RNA Sequencing
+    - Physicochemical Characterization
+    - In Vitro/In Vivo/Ex Vivo Biological Assays
+    - In Vitro/In Vivo/Ex Vivo Imaging
+    - Pharmacokinetics and Biodistribution
+    - Drug Release and Kinetics
+    - Immunological Assays
+    - Histology and Pathology Analysis
+    - Molecular and Protein Analysis
+    - Censored
+    - Insufficient Quantity
+    - Not Allowed To Collect
+    - Not Applicable
+    - Not Asked
+    - Not Assessed
+    - Not Available
+    - Not Evaluable
+    - Not Otherwise Specified
+    - Not Reported
+    - Not Specified
+    - Response Declined
+    - Technical Problem
+    - Temporarily Unavailable
+    - Unknown
