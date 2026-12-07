@@ -2,1485 +2,1487 @@ Terms:
   AIDS-related cervical cancer:
     Origin: CTEP-SDC
     Code: '10008229'
-    Version: "1"
+    Version: 1
     Value: AIDS-related cervical cancer
     Definition: AIDS-related cervical cancer
   AIDS-related HPV infections:
     Origin: CTEP-SDC
     Code: '10063001'
-    Version: "1"
+    Version: 1
     Value: AIDS-related HPV infections
     Definition: AIDS-related HPV infections
   AIDS-related anal cancer:
     Origin: CTEP-SDC
     Code: '10065860'
-    Version: "1"
+    Version: 1
     Value: AIDS-related anal cancer
     Definition: AIDS-related anal cancer
   AIDS-related HPV-related cancer, NOS:
     Origin: CTEP-SDC
     Code: '90600068'
-    Version: "1"
-    Value: AIDS-related HPV-related cancer
+    Version: 1
+    Value: AIDS-related HPV-related cancer, NOS
     Definition: AIDS-related HPV-related cancer, NOS
   AIDS-related Kaposi sarcoma:
     Origin: CTEP-SDC
     Code: '10023290'
-    Version: "1"
+    Version: 1
     Value: AIDS-related Kaposi sarcoma
     Definition: AIDS-related Kaposi sarcoma
   AIDS-related Hodgkin lymphoma:
     Origin: CTEP-SDC
     Code: '90600076'
-    Version: "1"
+    Version: 1
     Value: AIDS-related Hodgkin lymphoma
     Definition: AIDS-related Hodgkin lymphoma
   AIDS-related primary CNS lymphoma:
     Origin: CTEP-SDC
     Code: '90600080'
-    Version: "1"
+    Version: 1
     Value: AIDS-related primary CNS lymphoma
     Definition: AIDS-related primary CNS lymphoma
   AIDS-related Non-Hodgkin lymphoma:
     Origin: CTEP-SDC
     Code: '90600308'
-    Version: "1"
-    Value: AIDS-related NHL
+    Version: 1
+    Value: AIDS-related Non-Hodgkin lymphoma
     Definition: AIDS-related Non-Hodgkin lymphoma
   HIV test positive:
     Origin: CTEP-SDC
     Code: '10020188'
-    Version: "1"
+    Version: 1
     Value: HIV test positive
     Definition: HIV test positive
   Diffuse infiltrative lymphocytosis syndrome:
     Origin: CTEP-SDC
     Code: '10025280'
-    Version: "1"
-    Value: Diffuse infiltra. lymph. sydrome
+    Version: 1
+    Value: Diffuse infiltrative lymphocytosis syndrome
     Definition: Diffuse infiltrative lymphocytosis syndrome
   AIDS-related complications:
     Origin: CTEP-SDC
     Code: '10049026'
-    Version: "1"
+    Version: 1
     Value: AIDS-related complications
     Definition: AIDS-related complications
   Bone cancer, NOS:
     Origin: CTEP-SDC
     Code: '10053650'
-    Version: "1"
+    Version: 1
     Value: Bone cancer, NOS
     Definition: Bone cancer, NOS
   Chondrosarcoma:
     Origin: CTEP-SDC
     Code: '10008737'
-    Version: "1"
+    Version: 1
     Value: Chondrosarcoma
     Definition: Chondrosarcoma
   Ewing sarcoma/Peripheral primitive neuroectodermal tumor:
     Origin: CTEP-SDC
     Code: '10015563'
-    Version: "1"
-    Value: Ewing sarcoma/Peripheral PNET
+    Version: 1
+    Value: Ewing sarcoma/Peripheral primitive neuroectodermal tumor
     Definition: Ewing sarcoma/Peripheral primitive neuroectodermal tumor
   Osteosarcoma:
     Origin: CTEP-SDC
     Code: '10031291'
-    Version: "1"
+    Version: 1
     Value: Osteosarcoma
     Definition: Osteosarcoma
   Ductal carcinoma in situ:
     Origin: CTEP-SDC
     Code: '10013806'
-    Version: "1"
+    Version: 1
     Value: Ductal carcinoma in situ
     Definition: Ductal carcinoma in situ
   Lobular carcinoma in situ:
     Origin: CTEP-SDC
     Code: '10024744'
-    Version: "1"
+    Version: 1
     Value: Lobular carcinoma in situ
     Definition: Lobular carcinoma in situ
   Invasive breast carcinoma:
     Origin: CTEP-SDC
     Code: '10006190'
-    Version: "1"
+    Version: 1
     Value: Invasive breast carcinoma
     Definition: Invasive breast carcinoma
   Inflammatory breast carcinoma:
     Origin: CTEP-SDC
     Code: '10021980'
-    Version: "1"
+    Version: 1
     Value: Inflammatory breast carcinoma
     Definition: Inflammatory breast carcinoma
   Cystosarcoma phylloides of the breast:
     Origin: CTEP-SDC
     Code: '10053130'
-    Version: "1"
-    Value: Cystosarcoma phylloides - breast
+    Version: 1
+    Value: Cystosarcoma phylloides of the breast
     Definition: Cystosarcoma phylloides of the breast
   Breast cancer, NOS:
     Origin: CTEP-SDC
     Code: '10006285'
-    Version: "1"
+    Version: 1
     Value: Breast cancer, NOS
     Definition: Breast cancer, NOS
   Anaplastic astrocytoma:
     Origin: CTEP-SDC
     Code: '10002224'
-    Version: "1"
+    Version: 1
     Value: Anaplastic astrocytoma
     Definition: Anaplastic astrocytoma
   Diffuse brainstem glioma:
     Origin: CTEP-SDC
     Code: '10006143'
-    Version: "1"
+    Version: 1
     Value: Diffuse brainstem glioma
     Definition: Diffuse brainstem glioma
   High-grade astrocytoma, NOS:
     Origin: CTEP-SDC
     Code: '10008093'
-    Version: "1"
+    Version: 1
     Value: High-grade astrocytoma, NOS
     Definition: High-grade astrocytoma, NOS
   Glioblastoma multiforme:
     Origin: CTEP-SDC
     Code: '10018337'
-    Version: "1"
+    Version: 1
     Value: Glioblastoma multiforme
     Definition: Glioblastoma multiforme
   Low-grade astrocytoma, NOS:
     Origin: CTEP-SDC
     Code: '10003571'
-    Version: "1"
+    Version: 1
     Value: Low-grade astrocytoma, NOS
     Definition: Low-grade astrocytoma, NOS
   Fibrillary astrocytoma:
     Origin: CTEP-SDC
     Code: '10065889'
-    Version: "1"
+    Version: 1
     Value: Fibrillary astrocytoma
     Definition: Fibrillary astrocytoma
   Pilocytic astrocytoma:
     Origin: CTEP-SDC
     Code: '90600112'
-    Version: "1"
+    Version: 1
     Value: Pilocytic astrocytoma
     Definition: Pilocytic astrocytoma
   Choroid plexus carcinoma:
     Origin: CTEP-SDC
     Code: '90600120'
-    Version: "1"
+    Version: 1
     Value: Choroid plexus carcinoma
     Definition: Choroid plexus carcinoma
   CNS primary tumor, NOS:
     Origin: CTEP-SDC
     Code: '10007959'
-    Version: "1"
+    Version: 1
     Value: CNS primary tumor, NOS
     Definition: CNS primary tumor, NOS
   Pineal parenchymal tumor:
     Origin: CTEP-SDC
     Code: '10035054'
-    Version: "1"
+    Version: 1
     Value: Pineal parenchymal tumor
     Definition: Pineal parenchymal tumor
   Medulloblastoma:
     Origin: CTEP-SDC
     Code: '10027107'
-    Version: "1"
+    Version: 1
     Value: Medulloblastoma
     Definition: Medulloblastoma
   Supratentorial primitive neuroectodermal tumor:
     Origin: CTEP-SDC
     Code: '10056672'
-    Version: "1"
-    Value: Supratent. primitive neuro. tumor
+    Version: 1
+    Value: Supratentorial primitive neuroectodermal tumor
     Definition: Supratentorial primitive neuroectodermal tumor
   Atypical teratoid/rhabdoid tumor:
     Origin: CTEP-SDC
     Code: '10065870'
-    Version: "1"
+    Version: 1
     Value: Atypical teratoid/rhabdoid tumor
     Definition: Atypical teratoid/rhabdoid tumor
   Ependymoma, NOS:
     Origin: CTEP-SDC
     Code: '10014967'
-    Version: "1"
+    Version: 1
     Value: Ependymoma, NOS
     Definition: Ependymoma, NOS
   Germinoma of CNS:
     Origin: CTEP-SDC
     Code: '10065852'
-    Version: "1"
+    Version: 1
     Value: Germinoma of CNS
     Definition: Germinoma of CNS
   Nongerminomatous germ cell tumor of the CNS:
     Origin: CTEP-SDC
     Code: '10065853'
-    Version: "1"
-    Value: Nongerminomatous GCT - CNS
+    Version: 1
+    Value: Nongerminomatous germ cell tumor of the CNS
     Definition: Nongerminomatous germ cell tumor of the CNS
   Meningioma, NOS:
     Origin: CTEP-SDC
     Code: '10027189'
-    Version: "1"
+    Version: 1
     Value: Meningioma, NOS
     Definition: Meningioma, NOS
   Anaplastic oligodendroglioma:
     Origin: CTEP-SDC
     Code: '10026659'
-    Version: "1"
+    Version: 1
     Value: Anaplastic oligodendroglioma
     Definition: Anaplastic oligodendroglioma
   Oligodendroglioma, NOS:
     Origin: CTEP-SDC
     Code: '10030286'
-    Version: "1"
+    Version: 1
     Value: Oligodendroglioma, NOS
     Definition: Oligodendroglioma, NOS
   Craniopharyngioma:
     Origin: CTEP-SDC
     Code: '10011318'
-    Version: "1"
+    Version: 1
     Value: Craniopharyngioma
     Definition: Craniopharyngioma
   Pituitary gland cancer, NOS:
     Origin: CTEP-SDC
     Code: '10035106'
-    Version: "1"
+    Version: 1
     Value: Pituitary gland cancer, NOS
     Definition: Pituitary gland cancer, NOS
   CNS-excluded nervous system cancer, NOS:
     Origin: CTEP-SDC
     Code: '10029208'
-    Version: "1"
-    Value: CNS-excluded nervous sys. cancer
+    Version: 1
+    Value: CNS-excluded nervous system cancer, NOS
     Definition: CNS-excluded nervous system cancer, NOS
   Neuroblastoma:
     Origin: CTEP-SDC
     Code: '10029261'
-    Version: "1"
+    Version: 1
     Value: Neuroblastoma
     Definition: Neuroblastoma
   Neurofibromatosis:
     Origin: CTEP-SDC
     Code: '10029268'
-    Version: "1"
+    Version: 1
     Value: Neurofibromatosis
     Definition: Neurofibromatosis
   Adrenocortical carcinoma, NOS:
     Origin: CTEP-SDC
     Code: '10001327'
-    Version: "1"
-    Value: Adrenocortical carcinoma
+    Version: 1
+    Value: Adrenocortical carcinoma, NOS
     Definition: Adrenocortical carcinoma, NOS
   Endocrine cancer, NOS:
     Origin: CTEP-SDC
     Code: '10014709'
-    Version: "1"
+    Version: 1
     Value: Endocrine cancer, NOS
     Definition: Endocrine cancer, NOS
   Carcinoid tumor:
     Origin: CTEP-SDC
     Code: '10007276'
-    Version: "1"
+    Version: 1
     Value: Carcinoid tumor
     Definition: Carcinoid tumor
   Islet cell tumors of the pancreas:
     Origin: CTEP-SDC
     Code: '10033630'
-    Version: "1"
-    Value: Islet cell tumors - pancreas
+    Version: 1
+    Value: Islet cell tumors of the pancreas
     Definition: Islet cell tumors of the pancreas
   Pheochromocytoma (adrenal):
     Origin: CTEP-SDC
     Code: '10034876'
-    Version: "1"
+    Version: 1
     Value: Pheochromocytoma (adrenal)
     Definition: Pheochromocytoma (adrenal)
   Small cell carcinoma (extrapulmonary):
     Origin: CTEP-SDC
     Code: '10041056'
-    Version: "1"
-    Value: Small cell car. (extrapulmonary)
+    Version: 1
+    Value: Small cell carcinoma (extrapulmonary)
     Definition: Small cell carcinoma (extrapulmonary)
   Neuroendocrine cancer, NOS:
     Origin: CTEP-SDC
     Code: '10057270'
-    Version: "1"
+    Version: 1
     Value: Neuroendocrine cancer, NOS
     Definition: Neuroendocrine cancer, NOS
   Parathyroid cancer, NOS:
     Origin: CTEP-SDC
     Code: '10033965'
-    Version: "1"
+    Version: 1
     Value: Parathyroid cancer, NOS
     Definition: Parathyroid cancer, NOS
   Anaplastic thyroid carcinoma:
     Origin: CTEP-SDC
     Code: '10002240'
-    Version: "1"
+    Version: 1
     Value: Anaplastic thyroid carcinoma
     Definition: Anaplastic thyroid carcinoma
   Follicular thyroid carcinoma:
     Origin: CTEP-SDC
     Code: '10016935'
-    Version: "1"
+    Version: 1
     Value: Follicular thyroid carcinoma
     Definition: Follicular thyroid carcinoma
   Medullary thyroid carcinoma:
     Origin: CTEP-SDC
     Code: '10027105'
-    Version: "1"
+    Version: 1
     Value: Medullary thyroid carcinoma
     Definition: Medullary thyroid carcinoma
   Papillary thyroid carcinoma:
     Origin: CTEP-SDC
     Code: '10033701'
-    Version: "1"
+    Version: 1
     Value: Papillary thyroid carcinoma
     Definition: Papillary thyroid carcinoma
   Thyroid cancer, NOS:
     Origin: CTEP-SDC
     Code: '10043738'
-    Version: "1"
+    Version: 1
     Value: Thyroid cancer, NOS
     Definition: Thyroid cancer, NOS
   Hurthle cell neoplasm (thyroid):
     Origin: CTEP-SDC
     Code: '10065861'
-    Version: "1"
+    Version: 1
     Value: Hurthle cell neoplasm (thyroid)
     Definition: Hurthle cell neoplasm (thyroid)
   Malignant eye cancer, NOS:
     Origin: CTEP-SDC
     Code: '10025549'
-    Version: "1"
+    Version: 1
     Value: Malignant eye cancer, NOS
     Definition: Malignant eye cancer, NOS
   Retinoblastoma:
     Origin: CTEP-SDC
     Code: '10038918'
-    Version: "1"
+    Version: 1
     Value: Retinoblastoma
     Definition: Retinoblastoma
   Anal cancer, NOS:
     Origin: CTEP-SDC
     Code: '10002126'
-    Version: "1"
-    Value: Anal cancer
+    Version: 1
+    Value: Anal cancer, NOS
     Definition: Anal cancer, NOS
   Squamous cell carcinoma of the anus:
     Origin: CTEP-SDC
     Code: '10041840'
-    Version: "1"
-    Value: Squamous cell carcinoma - anus
+    Version: 1
+    Value: Squamous cell carcinoma of the anus
     Definition: Squamous cell carcinoma of the anus
   Adenocarcinoma of the colon:
     Origin: CTEP-SDC
     Code: '10009951'
-    Version: "1"
-    Value: Adenocarcinoma - colon
+    Version: 1
+    Value: Adenocarcinoma of the colon
     Definition: Adenocarcinoma of the colon
   Colorectal cancer, NOS:
     Origin: CTEP-SDC
     Code: '10010029'
-    Version: "1"
+    Version: 1
     Value: Colorectal cancer, NOS
     Definition: Colorectal cancer, NOS
   Adenocarcinoma of the rectum:
     Origin: CTEP-SDC
     Code: '10038045'
-    Version: "1"
-    Value: Adenocarcinoma - rectum
+    Version: 1
+    Value: Adenocarcinoma of the rectum
     Definition: Adenocarcinoma of the rectum
   Adenocarcinoma of the stomach:
     Origin: CTEP-SDC
     Code: '10001150'
-    Version: "1"
-    Value: Adenocarcinoma - stomach
+    Version: 1
+    Value: Adenocarcinoma of the stomach
     Definition: Adenocarcinoma of the stomach
   Gastric cancer, NOS:
     Origin: CTEP-SDC
     Code: '10017760'
-    Version: "1"
+    Version: 1
     Value: Gastric cancer, NOS
     Definition: Gastric cancer, NOS
   Adenocarcinoma of the esophagus:
     Origin: CTEP-SDC
     Code: '10030139'
-    Version: "1"
-    Value: Adenocarcinoma - esophagus
+    Version: 1
+    Value: Adenocarcinoma of the esophagus
     Definition: Adenocarcinoma of the esophagus
   Esophageal cancer, NOS:
     Origin: CTEP-SDC
     Code: '10030157'
-    Version: "1"
+    Version: 1
     Value: Esophageal cancer, NOS
     Definition: Esophageal cancer, NOS
   Squamous cell carcinoma of the esophagus:
     Origin: CTEP-SDC
     Code: '10030186'
-    Version: "1"
-    Value: Squamous cell car. - esophagus
+    Version: 1
+    Value: Squamous cell carcinoma of the esophagus
     Definition: Squamous cell carcinoma of the esophagus
   Adenocarcinoma of the gastroesophageal junction:
     Origin: CTEP-SDC
     Code: '10066354'
-    Version: "1"
-    Value: Adenocarcinoma - GEJ
+    Version: 1
+    Value: Adenocarcinoma of the gastroesophageal junction
     Definition: Adenocarcinoma of the gastroesophageal junction
   Gastrointestinal cancer, NOS:
     Origin: CTEP-SDC
     Code: '10017986'
-    Version: "1"
+    Version: 1
     Value: Gastrointestinal cancer, NOS
     Definition: Gastrointestinal cancer, NOS
   Cholangiocarcinoma, intrahepatic and extrahepatic bile ducts (adenocarcinoma):
     Origin: CTEP-SDC
     Code: '10004669'
-    Version: "1"
-    Value: Cholangiocar.- intra/extrahepatic
+    Version: 1
+    Value: Cholangiocarcinoma, intrahepatic and extrahepatic bile ducts (adenocarcinoma)
     Definition: Cholangiocarcinoma, intrahepatic and extrahepatic bile ducts (adenocarcinoma)
   Gall bladder carcinoma (adenocarcinoma):
     Origin: CTEP-SDC
     Code: '10017618'
-    Version: "1"
-    Value: Gall bladder carcinoma (adeno)
+    Version: 1
+    Value: Gall bladder carcinoma (adenocarcinoma)
     Definition: Gall bladder carcinoma (adenocarcinoma)
   Liver and hepatobiliary cancer, NOS:
     Origin: CTEP-SDC
     Code: '10019810'
-    Version: "1"
-    Value: Liver/hepatobiliary cancer
+    Version: 1
+    Value: Liver and hepatobiliary cancer, NOS
     Definition: Liver and hepatobiliary cancer, NOS
   Hepatoblastoma:
     Origin: CTEP-SDC
     Code: '10019822'
-    Version: "1"
+    Version: 1
     Value: Hepatoblastoma
     Definition: Hepatoblastoma
   Hepatocellular carcinoma:
     Origin: CTEP-SDC
     Code: '10049010'
-    Version: "1"
+    Version: 1
     Value: Hepatocellular carcinoma
     Definition: Hepatocellular carcinoma
   Pancreatic cancer (excluding Islets), NOS:
     Origin: CTEP-SDC
     Code: '10033612'
-    Version: "1"
-    Value: Pancreatic cancer (not Islets)
+    Version: 1
+    Value: Pancreatic cancer (excluding Islets), NOS
     Definition: Pancreatic cancer (excluding Islets), NOS
   Adenocarcinoma of the pancreas:
     Origin: CTEP-SDC
     Code: '10052747'
-    Version: "1"
-    Value: Adenocarcinoma - pancreas
+    Version: 1
+    Value: Adenocarcinoma of the pancreas
     Definition: Adenocarcinoma of the pancreas
   Cystadenocarcinoma of the pancreas:
     Origin: CTEP-SDC
     Code: '10065908'
-    Version: "1"
-    Value: Cystadenocarcinoma - pancreas
+    Version: 1
+    Value: Cystadenocarcinoma of the pancreas
     Definition: Cystadenocarcinoma of the pancreas
   Adenocarcinoma of the small intestine:
     Origin: CTEP-SDC
     Code: '10041115'
-    Version: "1"
-    Value: Adenocarcinoma - small intest.
+    Version: 1
+    Value: Adenocarcinoma of the small intestine
     Definition: Adenocarcinoma of the small intestine
   Small intestine cancer, NOS:
     Origin: CTEP-SDC
     Code: '10054184'
-    Version: "1"
+    Version: 1
     Value: Small intestine cancer, NOS
     Definition: Small intestine cancer, NOS
   Extragonadal germ cell tumors, NOS:
     Origin: CTEP-SDC
     Code: '10015790'
-    Version: "1"
-    Value: Extragonadal GCT, NOS
+    Version: 1
+    Value: Extragonadal germ cell tumors, NOS
     Definition: Extragonadal germ cell tumors, NOS
   Germ cell cancer, NOS:
     Origin: CTEP-SDC
     Code: '10018204'
-    Version: "1"
+    Version: 1
     Value: Germ cell cancer, NOS
     Definition: Germ cell cancer, NOS
   Ovarian nondysgerminomatous germ cell tumor, NOS:
     Origin: CTEP-SDC
     Code: '10052311'
-    Version: "1"
-    Value: Ovarian nondysgerm. GCT, NOS
+    Version: 1
+    Value: Ovarian nondysgerminomatous germ cell tumor, NOS
     Definition: Ovarian nondysgerminomatous germ cell tumor, NOS
   Ovarian dysgerminoma:
     Origin: CTEP-SDC
     Code: '10052759'
-    Version: "1"
+    Version: 1
     Value: Ovarian dysgerminoma
     Definition: Ovarian dysgerminoma
   Testicular nonseminomatous germ cell tumor, NOS:
     Origin: CTEP-SDC
     Code: '10043321'
-    Version: "1"
-    Value: Testicular nonseminomat. GCT, NOS
+    Version: 1
+    Value: Testicular nonseminomatous germ cell tumor, NOS
     Definition: Testicular nonseminomatous germ cell tumor, NOS
   Testicular seminoma:
     Origin: CTEP-SDC
     Code: '10043353'
-    Version: "1"
+    Version: 1
     Value: Testicular seminoma
     Definition: Testicular seminoma
   Head and neck cancer, NOS:
     Origin: CTEP-SDC
     Code: '10025960'
-    Version: "1"
-    Value: Head & neck cancer, NOS
+    Version: 1
+    Value: Head and neck cancer, NOS
     Definition: Head and neck cancer, NOS
   Head and neck precancerous condition:
     Origin: CTEP-SDC
     Code: '90600168'
-    Version: "1"
-    Value: H & N precancerous condition
+    Version: 1
+    Value: Head and neck precancerous condition
     Definition: Head and neck precancerous condition
   Laryngeal squamous cell carcinoma:
     Origin: CTEP-SDC
     Code: '10023843'
-    Version: "1"
+    Version: 1
     Value: Laryngeal squamous cell carcinoma
     Definition: Laryngeal squamous cell carcinoma
   Lip and oral cavity squamous cell carcinoma:
     Origin: CTEP-SDC
     Code: '10024534'
-    Version: "1"
-    Value: Lip/oral cavity squam. cell car.
+    Version: 1
+    Value: Lip and oral cavity squamous cell carcinoma
     Definition: Lip and oral cavity squamous cell carcinoma
   Pharyngeal (including Hypopharyngeal and Oropharyngeal) squamous cell carcinoma:
     Origin: CTEP-SDC
     Code: '10034819'
-    Version: "1"
-    Value: Pharyngeal squam. cell carcinoma
+    Version: 1
+    Value: Pharyngeal (including Hypopharyngeal and Oropharyngeal) squamous cell carcinoma
     Definition: Pharyngeal (including Hypopharyngeal and Oropharyngeal) squamous cell
       carcinoma
   Head and neck squamous cell carcinoma, NOS:
     Origin: CTEP-SDC
     Code: '10060121'
-    Version: "1"
-    Value: H & N squamous cell car., NOS
+    Version: 1
+    Value: Head and neck squamous cell carcinoma, NOS
     Definition: Head and neck squamous cell carcinoma, NOS
   Nasopharyngeal carcinoma:
     Origin: CTEP-SDC
     Code: '10028786'
-    Version: "1"
+    Version: 1
     Value: Nasopharyngeal carcinoma
     Definition: Nasopharyngeal carcinoma
   Salivary gland cancer:
     Origin: CTEP-SDC
     Code: '10039397'
-    Version: "1"
+    Version: 1
     Value: Salivary gland cancer
     Definition: Salivary gland cancer
   Hematopoietic malignancy, NOS:
     Origin: CTEP-SDC
     Code: '10018864'
-    Version: "1"
+    Version: 1
     Value: Hematopoietic malignancy, NOS
     Definition: Hematopoietic malignancy, NOS
   Langerhans cell histiocytosis:
     Origin: CTEP-SDC
     Code: '10025581'
-    Version: "1"
+    Version: 1
     Value: Langerhans cell histiocytosis
     Definition: Langerhans cell histiocytosis
   Systemic mastocytosis, NOS:
     Origin: CTEP-SDC
     Code: '10025638'
-    Version: "1"
+    Version: 1
     Value: Systemic mastocytosis, NOS
     Definition: Systemic mastocytosis, NOS
   Acute lymphoblastic leukemia, NOS:
     Origin: CTEP-SDC
     Code: '10000846'
-    Version: "1"
-    Value: Acute lymphoblastic leukemia
+    Version: 1
+    Value: Acute lymphoblastic leukemia, NOS
     Definition: Acute lymphoblastic leukemia, NOS
   Precursor B-lymphoblastic leukemia (B-precursor ALL):
     Origin: CTEP-SDC
     Code: '10003890'
-    Version: "1"
-    Value: B-precursor ALL
+    Version: 1
+    Value: Precursor B-lymphoblastic leukemia (B-precursor ALL)
     Definition: Precursor B-lymphoblastic leukemia (B-precursor ALL)
   Precursor T-lymphoblastic leukemia (T-cell ALL):
     Origin: CTEP-SDC
     Code: '10054569'
-    Version: "1"
-    Value: T-cell ALL
+    Version: 1
+    Value: Precursor T-lymphoblastic leukemia (T-cell ALL)
     Definition: Precursor T-lymphoblastic leukemia (T-cell ALL)
   Acute myeloid leukemia, NOS:
     Origin: CTEP-SDC
     Code: '10000884'
-    Version: "1"
-    Value: Acute myeloid leukemia
+    Version: 1
+    Value: Acute myeloid leukemia, NOS
     Definition: Acute myeloid leukemia, NOS
   Acute promyelocytic leukemia:
     Origin: CTEP-SDC
     Code: '10001019'
-    Version: "1"
+    Version: 1
     Value: Acute promyelocytic leukemia
     Definition: Acute promyelocytic leukemia
   Treatment related acute myeloid leukemia:
     Origin: CTEP-SDC
     Code: '10066353'
-    Version: "1"
-    Value: Treatment related AML
+    Version: 1
+    Value: Treatment related acute myeloid leukemia
     Definition: Treatment related acute myeloid leukemia
   Adult T-cell leukemia/lymphoma:
     Origin: CTEP-SDC
     Code: '10001415'
-    Version: "1"
+    Version: 1
     Value: Adult T-cell leukemia/lymphoma
     Definition: Adult T-cell leukemia/lymphoma
   Chronic lymphocytic leukemia, NOS:
     Origin: CTEP-SDC
     Code: '10008960'
-    Version: "1"
+    Version: 1
     Value: Chronic lymphocytic leukemia, NOS
     Definition: Chronic lymphocytic leukemia, NOS
   Hairy cell leukemia:
     Origin: CTEP-SDC
     Code: '10019053'
-    Version: "1"
+    Version: 1
     Value: Hairy cell leukemia
     Definition: Hairy cell leukemia
   Prolymphocytic leukemia (B or T-cell):
     Origin: CTEP-SDC
     Code: '10036888'
-    Version: "1"
-    Value: Prolymphocytic leukemia (B or T)
+    Version: 1
+    Value: Prolymphocytic leukemia (B or T-cell)
     Definition: Prolymphocytic leukemia (B or T-cell)
   T-cell large granular lymphocytic leukemia:
     Origin: CTEP-SDC
     Code: '10065862'
-    Version: "1"
-    Value: T-cell large gran. lymph. leuk.
+    Version: 1
+    Value: T-cell large granular lymphocytic leukemia
     Definition: T-cell large granular lymphocytic leukemia
   Chronic myelogenous leukemia, Philadelphia chromosome positive:
     Origin: CTEP-SDC
     Code: '10009013'
-    Version: "1"
-    Value: CML - Philadelphia chromosome
+    Version: 1
+    Value: Chronic myelogenous leukemia, Philadelphia chromosome positive
     Definition: Chronic myelogenous leukemia, Philadelphia chromosome positive
   Essential thrombocythemia:
     Origin: CTEP-SDC
     Code: '10015493'
-    Version: "1"
+    Version: 1
     Value: Essential thrombocythemia
     Definition: Essential thrombocythemia
   Chronic idiopathic myelofibrosis:
     Origin: CTEP-SDC
     Code: '10028537'
-    Version: "1"
+    Version: 1
     Value: Chronic idiopathic myelofibrosis
     Definition: Chronic idiopathic myelofibrosis
   Polycythemia vera:
     Origin: CTEP-SDC
     Code: '10036061'
-    Version: "1"
+    Version: 1
     Value: Polycythemia vera
     Definition: Polycythemia vera
   Chronic eosinophilic leukemia/hypereosinophilic syndrome:
     Origin: CTEP-SDC
     Code: '10065872'
-    Version: "1"
-    Value: CEL/Hypereosinophilic syndrome
+    Version: 1
+    Value: Chronic eosinophilic leukemia/hypereosinophilic syndrome
     Definition: Chronic eosinophilic leukemia/hypereosinophilic syndrome
   Leukemia, NOS:
     Origin: CTEP-SDC
     Code: '10024312'
-    Version: "1"
+    Version: 1
     Value: Leukemia, NOS
     Definition: Leukemia, NOS
   Myelodysplastic syndrome, NOS:
     Origin: CTEP-SDC
     Code: '10028534'
-    Version: "1"
+    Version: 1
     Value: Myelodysplastic syndrome, NOS
     Definition: Myelodysplastic syndrome, NOS
   Chronic myelomonocytic leukemia:
     Origin: CTEP-SDC
     Code: '10009018'
-    Version: "1"
+    Version: 1
     Value: Chronic myelomonocytic leukemia
     Definition: Chronic myelomonocytic leukemia
   Juvenile myelomonocytic leukemia:
     Origin: CTEP-SDC
     Code: '10023249'
-    Version: "1"
+    Version: 1
     Value: Juvenile myelomonocytic leukemia
     Definition: Juvenile myelomonocytic leukemia
   Lymphomatoid granulomatosis:
     Origin: CTEP-SDC
     Code: '10025325'
-    Version: "1"
+    Version: 1
     Value: Lymphomatoid granulomatosis
     Definition: Lymphomatoid granulomatosis
   Hodgkin lymphoma nodular lymphocyte predominant type, NOS:
     Origin: CTEP-SDC
     Code: '10020231'
-    Version: "1"
-    Value: Hodgkin lymphoma nodular LP, NOS
+    Version: 1
+    Value: Hodgkin lymphoma nodular lymphocyte predominant type, NOS
     Definition: Hodgkin lymphoma nodular lymphocyte predominant type, NOS
   Hodgkin lymphoma, NOS:
     Origin: CTEP-SDC
     Code: '10020255'
-    Version: "1"
+    Version: 1
     Value: Hodgkin lymphoma, NOS
     Definition: Hodgkin lymphoma, NOS
   Hodgkin lymphoma-like post-transplant lymphoproliferative disorder:
     Origin: CTEP-SDC
     Code: '90600328'
-    Version: "1"
-    Value: Hodgkin lymphoma - like PTLD
+    Version: 1
+    Value: Hodgkin lymphoma-like post-transplant lymphoproliferative disorder
     Definition: Hodgkin lymphoma-like post-transplant lymphoproliferative disorder
   Lymphoma, NOS:
     Origin: CTEP-SDC
     Code: '10025316'
-    Version: "1"
+    Version: 1
     Value: Lymphoma, NOS
     Definition: Lymphoma, NOS
   Small lymphocytic lymphoma, NOS:
     Origin: CTEP-SDC
     Code: '10003910'
-    Version: "1"
+    Version: 1
     Value: Small lymphocytic lymphoma, NOS
     Definition: Small lymphocytic lymphoma, NOS
   Burkitt lymphoma/leukemia:
     Origin: CTEP-SDC
     Code: '10006597'
-    Version: "1"
+    Version: 1
     Value: Burkitt lymphoma/leukemia
     Definition: Burkitt lymphoma/leukemia
   Primary CNS lymphoma:
     Origin: CTEP-SDC
     Code: '10007953'
-    Version: "1"
+    Version: 1
     Value: Primary CNS lymphoma
     Definition: Primary CNS lymphoma
   Cutaneous T-cell lymphoma/Sezary syndrome:
     Origin: CTEP-SDC
     Code: '10011677'
-    Version: "1"
-    Value: CTCL / Sezary syndrome
+    Version: 1
+    Value: Cutaneous T-cell lymphoma/Sezary syndrome
     Definition: Cutaneous T-cell lymphoma/Sezary syndrome
   Diffuse large B-cell lymphoma:
     Origin: CTEP-SDC
     Code: '10012820'
-    Version: "1"
+    Version: 1
     Value: Diffuse large B-cell lymphoma
     Definition: Diffuse large B-cell lymphoma
   Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue (MALT-lymphoma):
     Origin: CTEP-SDC
     Code: '10015822'
-    Version: "1"
-    Value: MALT-lymphoma
+    Version: 1
+    Value: Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid
+      tissue (MALT-lymphoma)
     Definition: Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid
       tissue (MALT-lymphoma)
   Follicular lymphoma:
     Origin: CTEP-SDC
     Code: '10016896'
-    Version: "1"
+    Version: 1
     Value: Follicular lymphoma
     Definition: Follicular lymphoma
   Mantle cell lymphoma:
     Origin: CTEP-SDC
     Code: '10026799'
-    Version: "1"
+    Version: 1
     Value: Mantle cell lymphoma
     Definition: Mantle cell lymphoma
   Cutaneous T-cell lymphoma/Mycosis fungoides:
     Origin: CTEP-SDC
     Code: '10028500'
-    Version: "1"
-    Value: CTCL/ Mycosis fungoides
+    Version: 1
+    Value: Cutaneous T-cell lymphoma/Mycosis fungoides
     Definition: Cutaneous T-cell lymphoma/Mycosis fungoides
   Nodal marginal zone B-cell lymphoma:
     Origin: CTEP-SDC
     Code: '10029462'
-    Version: "1"
-    Value: Nodal marginal zone B-cell lymph.
+    Version: 1
+    Value: Nodal marginal zone B-cell lymphoma
     Definition: Nodal marginal zone B-cell lymphoma
   Non-Hodgkin lymphoma, NOS:
     Origin: CTEP-SDC
     Code: '10029593'
-    Version: "1"
-    Value: NHL, NOS
+    Version: 1
+    Value: Non-Hodgkin lymphoma, NOS
     Definition: Non-Hodgkin lymphoma, NOS
   Peripheral T-cell lymphoma, NOS:
     Origin: CTEP-SDC
     Code: '10034624'
-    Version: "1"
+    Version: 1
     Value: Peripheral T-cell lymphoma, NOS
     Definition: Peripheral T-cell lymphoma, NOS
   Precursor B-lymphoblastic lymphoma:
     Origin: CTEP-SDC
     Code: '10036525'
-    Version: "1"
-    Value: Precur. B-lymphoblastic lymphoma
+    Version: 1
+    Value: Precursor B-lymphoblastic lymphoma
     Definition: Precursor B-lymphoblastic lymphoma
   Precursor T-lymphoblastic lymphoma:
     Origin: CTEP-SDC
     Code: '10036545'
-    Version: "1"
-    Value: Precur. T-lymphoblastic lymphoma
+    Version: 1
+    Value: Precursor T-lymphoblastic lymphoma
     Definition: Precursor T-lymphoblastic lymphoma
   Mediastinal (thymic) large B-cell lymphoma:
     Origin: CTEP-SDC
     Code: '10036712'
-    Version: "1"
-    Value: Mediastinal large B-cell lymphoma
+    Version: 1
+    Value: Mediastinal (thymic) large B-cell lymphoma
     Definition: Mediastinal (thymic) large B-cell lymphoma
   Lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia):
     Origin: CTEP-SDC
     Code: '10047803'
-    Version: "1"
-    Value: Lymphoplasmacytic lymphoma
+    Version: 1
+    Value: Lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia)
     Definition: Lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia)
   Non-Hodgkin lymphoma, aggressive, NOS:
     Origin: CTEP-SDC
     Code: '10063908'
-    Version: "1"
-    Value: NHL, aggressive, NOS
+    Version: 1
+    Value: Non-Hodgkin lymphoma, aggressive, NOS
     Definition: Non-Hodgkin lymphoma, aggressive, NOS
   Extranodal NK/T-cell lymphoma, nasal type:
     Origin: CTEP-SDC
     Code: '10065855'
-    Version: "1"
-    Value: Extranodal NK/T lymphoma-nasal
+    Version: 1
+    Value: Extranodal NK/T-cell lymphoma, nasal type
     Definition: Extranodal NK/T-cell lymphoma, nasal type
   Non-Hodgkin lymphoma, indolent, NOS:
     Origin: CTEP-SDC
     Code: '10065856'
-    Version: "1"
-    Value: NHL, indolent, NOS
+    Version: 1
+    Value: Non-Hodgkin lymphoma, indolent, NOS
     Definition: Non-Hodgkin lymphoma, indolent, NOS
   Primary effusion lymphoma:
     Origin: CTEP-SDC
     Code: '10065857'
-    Version: "1"
+    Version: 1
     Value: Primary effusion lymphoma
     Definition: Primary effusion lymphoma
   Anaplastic large-cell lymphoma, primary cutaneous type:
     Origin: CTEP-SDC
     Code: '10065863'
-    Version: "1"
-    Value: ALCL, cutaneous
+    Version: 1
+    Value: Anaplastic large-cell lymphoma, primary cutaneous type
     Definition: Anaplastic large-cell lymphoma, primary cutaneous type
   Anaplastic large-cell lymphoma, primary systemic type:
     Origin: CTEP-SDC
     Code: '10065864'
-    Version: "1"
-    Value: ALCL, systemic
+    Version: 1
+    Value: Anaplastic large-cell lymphoma, primary systemic type
     Definition: Anaplastic large-cell lymphoma, primary systemic type
   Post-transplant lymphoproliferative disorder (Monoclonal), NOS:
     Origin: CTEP-SDC
     Code: '90600336'
-    Version: "1"
-    Value: PTLD (Monoclonal)
+    Version: 1
+    Value: Post-transplant lymphoproliferative disorder (Monoclonal), NOS
     Definition: Post-transplant lymphoproliferative disorder (Monoclonal), NOS
   Post-transplant lymphoproliferative disorder (Polyclonal), NOS:
     Origin: CTEP-SDC
     Code: '90600340'
-    Version: "1"
-    Value: PTLD (Polyclonal)
+    Version: 1
+    Value: Post-transplant lymphoproliferative disorder (Polyclonal), NOS
     Definition: Post-transplant lymphoproliferative disorder (Polyclonal), NOS
   Monoclonal gammopathy of undetermined significance (MGUS):
     Origin: CTEP-SDC
     Code: '10020631'
-    Version: "1"
-    Value: MGUS
+    Version: 1
+    Value: Monoclonal gammopathy of undetermined significance (MGUS)
     Definition: Monoclonal gammopathy of undetermined significance (MGUS)
   Myeloma, NOS:
     Origin: CTEP-SDC
     Code: '10028566'
-    Version: "1"
+    Version: 1
     Value: Myeloma, NOS
     Definition: Myeloma, NOS
   Solitary plasmacytoma:
     Origin: CTEP-SDC
     Code: '10035484'
-    Version: "1"
+    Version: 1
     Value: Solitary plasmacytoma
     Definition: Solitary plasmacytoma
   Graft versus host disease, acute:
     Origin: CTEP-SDC
     Code: '10000802'
-    Version: "1"
-    Value: GVHD, acute
+    Version: 1
+    Value: Graft versus host disease, acute
     Definition: Graft versus host disease, acute
   Amyloidosis:
     Origin: CTEP-SDC
     Code: '10002024'
-    Version: "1"
+    Version: 1
     Value: Amyloidosis
     Definition: Amyloidosis
   Graft versus host disease, chronic:
     Origin: CTEP-SDC
     Code: '10008907'
-    Version: "1"
-    Value: GVHD, chronic
+    Version: 1
+    Value: Graft versus host disease, chronic
     Definition: Graft versus host disease, chronic
   Immune disorder, NOS:
     Origin: CTEP-SDC
     Code: '10021425'
-    Version: "1"
+    Version: 1
     Value: Immune disorder, NOS
     Definition: Immune disorder, NOS
   Immunosuppression disorders:
     Origin: CTEP-SDC
     Code: '10021510'
-    Version: "1"
+    Version: 1
     Value: Immunosuppression disorders
     Definition: Immunosuppression disorders
   Lymphocytic interstitial pneumonitis:
     Origin: CTEP-SDC
     Code: '10035755'
-    Version: "1"
-    Value: Lymphocytic interst. pneumonitis
+    Version: 1
+    Value: Lymphocytic interstitial pneumonitis
     Definition: Lymphocytic interstitial pneumonitis
   Lymphoadenopathy with polyclonal hypergammaglobulinemia:
     Origin: CTEP-SDC
     Code: '90002028'
-    Version: "1"
-    Value: Lymphoadenopathy w/ polyclonal
+    Version: 1
+    Value: Lymphoadenopathy with polyclonal hypergammaglobulinemia
     Definition: Lymphoadenopathy with polyclonal hypergammaglobulinemia
   Clear cell sarcoma of the kidney:
     Origin: CTEP-SDC
     Code: '10009253'
-    Version: "1"
-    Value: Clear cell sarcoma - kidney
+    Version: 1
+    Value: Clear cell sarcoma of the kidney
     Definition: Clear cell sarcoma of the kidney
   Kidney cancer, NOS:
     Origin: CTEP-SDC
     Code: '10038485'
-    Version: "1"
+    Version: 1
     Value: Kidney cancer, NOS
     Definition: Kidney cancer, NOS
   Renal cell carcinoma, clear cell adenocarcinoma:
     Origin: CTEP-SDC
     Code: '10009251'
-    Version: "1"
-    Value: RCC, clear cell adenocarcinoma
+    Version: 1
+    Value: Renal cell carcinoma, clear cell adenocarcinoma
     Definition: Renal cell carcinoma, clear cell adenocarcinoma
   Papillary renal cell carcinoma:
     Origin: CTEP-SDC
     Code: '10033702'
-    Version: "1"
+    Version: 1
     Value: Papillary renal cell carcinoma
     Definition: Papillary renal cell carcinoma
   Renal cell carcinoma, NOS:
     Origin: CTEP-SDC
     Code: '10038415'
-    Version: "1"
+    Version: 1
     Value: Renal cell carcinoma, NOS
     Definition: Renal cell carcinoma, NOS
   Collecting duct renal cancer:
     Origin: CTEP-SDC
     Code: '10066351'
-    Version: "1"
+    Version: 1
     Value: Collecting duct renal cancer
     Definition: Collecting duct renal cancer
   Renal cell carcinoma with sarcomatoid features:
     Origin: CTEP-SDC
     Code: '10066352'
-    Version: "1"
-    Value: RCC w/ sarcomatoid features
+    Version: 1
+    Value: Renal cell carcinoma with sarcomatoid features
     Definition: Renal cell carcinoma with sarcomatoid features
   Rhabdoid tumor of the kidney:
     Origin: CTEP-SDC
     Code: '10039019'
-    Version: "1"
+    Version: 1
     Value: Rhabdoid tumor of the kidney
     Definition: Rhabdoid tumor of the kidney
   Wilms tumor (Nephroblastoma):
     Origin: CTEP-SDC
     Code: '10029145'
-    Version: "1"
+    Version: 1
     Value: Wilms tumor (Nephroblastoma)
     Definition: Wilms tumor (Nephroblastoma)
   Lung cancer, NOS:
     Origin: CTEP-SDC
     Code: '10025065'
-    Version: "1"
+    Version: 1
     Value: Lung cancer, NOS
     Definition: Lung cancer, NOS
   Thymoma:
     Origin: CTEP-SDC
     Code: '10043673'
-    Version: "1"
+    Version: 1
     Value: Thymoma
     Definition: Thymoma
   Mesothelioma:
     Origin: CTEP-SDC
     Code: '10027410'
-    Version: "1"
+    Version: 1
     Value: Mesothelioma
     Definition: Mesothelioma
   Lung adenocarcinoma:
     Origin: CTEP-SDC
     Code: '10025032'
-    Version: "1"
+    Version: 1
     Value: Lung adenocarcinoma
     Definition: Lung adenocarcinoma
   Squamous cell lung carcinoma:
     Origin: CTEP-SDC
     Code: '10025126'
-    Version: "1"
+    Version: 1
     Value: Squamous cell lung carcinoma
     Definition: Squamous cell lung carcinoma
   Non-small cell lung cancer, NOS:
     Origin: CTEP-SDC
     Code: '10029514'
-    Version: "1"
+    Version: 1
     Value: Non-small cell lung cancer, NOS
     Definition: Non-small cell lung cancer, NOS
   Bronchioloalveolar carcinoma:
     Origin: CTEP-SDC
     Code: '10058354'
-    Version: "1"
+    Version: 1
     Value: Bronchioloalveolar carcinoma
     Definition: Bronchioloalveolar carcinoma
   Lung adenocarcinoma with bronchioloalveolar features:
     Origin: CTEP-SDC
     Code: '90600324'
-    Version: "1"
-    Value: Lung adenocar. w/ bronch. feat.
+    Version: 1
+    Value: Lung adenocarcinoma with bronchioloalveolar features
     Definition: Lung adenocarcinoma with bronchioloalveolar features
   Small cell lung cancer:
     Origin: CTEP-SDC
     Code: '10041071'
-    Version: "1"
+    Version: 1
     Value: Small cell lung cancer
     Definition: Small cell lung cancer
   Adenocarcinoma, NOS:
     Origin: CTEP-SDC
     Code: '10001166'
-    Version: "1"
+    Version: 1
     Value: Adenocarcinoma, NOS
     Definition: Adenocarcinoma, NOS
   Carcinoma, NOS:
     Origin: CTEP-SDC
     Code: '10007423'
-    Version: "1"
+    Version: 1
     Value: Carcinoma, NOS
     Definition: Carcinoma, NOS
   Leptomeningeal metastases, NOS:
     Origin: CTEP-SDC
     Code: '10024233'
-    Version: "1"
+    Version: 1
     Value: Leptomeningeal metastases, NOS
     Definition: Leptomeningeal metastases, NOS
   Malignant ascites, NOS:
     Origin: CTEP-SDC
     Code: '10025538'
-    Version: "1"
+    Version: 1
     Value: Malignant ascites, NOS
     Definition: Malignant ascites, NOS
   Pleural effusion, NOS:
     Origin: CTEP-SDC
     Code: '10026673'
-    Version: "1"
+    Version: 1
     Value: Pleural effusion, NOS
     Definition: Pleural effusion, NOS
   Metastases to bone, NOS:
     Origin: CTEP-SDC
     Code: '10027452'
-    Version: "1"
+    Version: 1
     Value: Metastases to bone, NOS
     Definition: Metastases to bone, NOS
   Metastases to liver, NOS:
     Origin: CTEP-SDC
     Code: '10027457'
-    Version: "1"
+    Version: 1
     Value: Metastases to liver, NOS
     Definition: Metastases to liver, NOS
   Metastases to lung, NOS:
     Origin: CTEP-SDC
     Code: '10027458'
-    Version: "1"
+    Version: 1
     Value: Metastases to lung, NOS
     Definition: Metastases to lung, NOS
   Metastases to skin, NOS:
     Origin: CTEP-SDC
     Code: '10027465'
-    Version: "1"
+    Version: 1
     Value: Metastases to skin, NOS
     Definition: Metastases to skin, NOS
   Metastases to peritoneum, NOS:
     Origin: CTEP-SDC
     Code: '10051676'
-    Version: "1"
+    Version: 1
     Value: Metastases to peritoneum, NOS
     Definition: Metastases to peritoneum, NOS
   Metastases to brain parenchyma, NOS:
     Origin: CTEP-SDC
     Code: '10059282'
-    Version: "1"
-    Value: Metast. to brain parenchyma, NOS
+    Version: 1
+    Value: Metastases to brain parenchyma, NOS
     Definition: Metastases to brain parenchyma, NOS
   Miscellaneous neoplasm, NOS:
     Origin: CTEP-SDC
     Code: '10025691'
-    Version: "1"
+    Version: 1
     Value: Miscellaneous neoplasm, NOS
     Definition: Miscellaneous neoplasm, NOS
   Solid tumor, NOS:
     Origin: CTEP-SDC
     Code: '10029000'
-    Version: "1"
+    Version: 1
     Value: Solid tumor, NOS
     Definition: Solid tumor, NOS
   Vascular tumor, NOS:
     Origin: CTEP-SDC
     Code: '10055031'
-    Version: "1"
+    Version: 1
     Value: Vascular tumor, NOS
     Definition: Vascular tumor, NOS
   Non-neoplastic disorder, NOS:
     Origin: CTEP-SDC
     Code: '90600296'
-    Version: "1"
-    Value: Non-neoplastic condition, NOS
+    Version: 1
+    Value: Non-neoplastic disorder, NOS
     Definition: Non-neoplastic disorder, NOS
   Healthy Participant:
     Origin: CTEP-SDC
     Code: '90600297'
-    Version: "1"
+    Version: 1
     Value: Healthy Participant
     Definition: Healthy Participant
   High Risk Participant:
     Origin: CTEP-SDC
     Code: '90600298'
-    Version: "1"
+    Version: 1
     Value: High Risk Participant
     Definition: High Risk Participant
   Adenocarcinoma of the cervix:
     Origin: CTEP-SDC
     Code: '10008224'
-    Version: "1"
-    Value: Adenocarcinoma - cervix
+    Version: 1
+    Value: Adenocarcinoma of the cervix
     Definition: Adenocarcinoma of the cervix
   Cervical cancer, NOS:
     Origin: CTEP-SDC
     Code: '10008238'
-    Version: "1"
+    Version: 1
     Value: Cervical cancer, NOS
     Definition: Cervical cancer, NOS
   Squamous cervical cancer:
     Origin: CTEP-SDC
     Code: '10041848'
-    Version: "1"
+    Version: 1
     Value: Squamous cervical cancer
     Definition: Squamous cervical cancer
   Cervical intraepithelial neoplasia (CIN):
     Origin: CTEP-SDC
     Code: '10059383'
-    Version: "1"
-    Value: Cervical intraepith. neoplasia
+    Version: 1
+    Value: Cervical intraepithelial neoplasia (CIN)
     Definition: Cervical intraepithelial neoplasia (CIN)
   Female reproductive system cancer, NOS:
     Origin: CTEP-SDC
     Code: '10016411'
-    Version: "1"
-    Value: Female reprod. system cancer, NOS
+    Version: 1
+    Value: Female reproductive system cancer, NOS
     Definition: Female reproductive system cancer, NOS
   Gestational trophoblastic disease:
     Origin: CTEP-SDC
     Code: '10018212'
-    Version: "1"
+    Version: 1
     Value: Gestational trophoblastic disease
     Definition: Gestational trophoblastic disease
   Fallopian tube carcinoma:
     Origin: CTEP-SDC
     Code: '10016180'
-    Version: "1"
+    Version: 1
     Value: Fallopian tube carcinoma
     Definition: Fallopian tube carcinoma
   Primary peritoneal carcinoma:
     Origin: CTEP-SDC
     Code: '10026669'
-    Version: "1"
+    Version: 1
     Value: Primary peritoneal carcinoma
     Definition: Primary peritoneal carcinoma
   Ovarian epithelial cancer:
     Origin: CTEP-SDC
     Code: '10033159'
-    Version: "1"
+    Version: 1
     Value: Ovarian epithelial cancer
     Definition: Ovarian epithelial cancer
   Ovarian tumors of low malignant potential:
     Origin: CTEP-SDC
     Code: '10033268'
-    Version: "1"
-    Value: Ovarian tum. of low malig. poten.
+    Version: 1
+    Value: Ovarian tumors of low malignant potential
     Definition: Ovarian tumors of low malignant potential
   Ovarian cancer, NOS:
     Origin: CTEP-SDC
     Code: '10033272'
-    Version: "1"
+    Version: 1
     Value: Ovarian cancer, NOS
     Definition: Ovarian cancer, NOS
   Ovarian stromal cancer:
     Origin: CTEP-SDC
     Code: '10065858'
-    Version: "1"
+    Version: 1
     Value: Ovarian stromal cancer
     Definition: Ovarian stromal cancer
   Carcinosarcoma of the uterus:
     Origin: CTEP-SDC
     Code: '10007508'
-    Version: "1"
+    Version: 1
     Value: Carcinosarcoma of the uterus
     Definition: Carcinosarcoma of the uterus
   Endometrioid endometrial adenocarcinoma:
     Origin: CTEP-SDC
     Code: '10014735'
-    Version: "1"
-    Value: Endometrioid endomet. adenocar.
+    Version: 1
+    Value: Endometrioid endometrial adenocarcinoma
     Definition: Endometrioid endometrial adenocarcinoma
   Serous endometrial adenocarcinoma:
     Origin: CTEP-SDC
     Code: '10033700'
-    Version: "1"
+    Version: 1
     Value: Serous endometrial adenocarcinoma
     Definition: Serous endometrial adenocarcinoma
   Leiomyosarcoma of the uterus:
     Origin: CTEP-SDC
     Code: '10046799'
-    Version: "1"
-    Value: Leiomyosarcoma - uterus
+    Version: 1
+    Value: Leiomyosarcoma of the uterus
     Definition: Leiomyosarcoma of the uterus
   Uterine cancer, NOS:
     Origin: CTEP-SDC
     Code: '10046804'
-    Version: "1"
+    Version: 1
     Value: Uterine cancer, NOS
     Definition: Uterine cancer, NOS
   Endometrial stromal sarcoma:
     Origin: CTEP-SDC
     Code: '10048397'
-    Version: "1"
+    Version: 1
     Value: Endometrial stromal sarcoma
     Definition: Endometrial stromal sarcoma
   Vaginal cancer, NOS:
     Origin: CTEP-SDC
     Code: '10046888'
-    Version: "1"
+    Version: 1
     Value: Vaginal cancer, NOS
     Definition: Vaginal cancer, NOS
   Vaginal intraepithelial neoplasia (VIN):
     Origin: CTEP-SDC
     Code: '10046890'
-    Version: "1"
-    Value: Vaginal intraepithelial neoplasia
+    Version: 1
+    Value: Vaginal intraepithelial neoplasia (VIN)
     Definition: Vaginal intraepithelial neoplasia (VIN)
   Vulvar cancer, NOS:
     Origin: CTEP-SDC
     Code: '10047743'
-    Version: "1"
+    Version: 1
     Value: Vulvar cancer, NOS
     Definition: Vulvar cancer, NOS
   Male reproductive system cancer, NOS:
     Origin: CTEP-SDC
     Code: '10025519'
-    Version: "1"
-    Value: Male reprod. system cancer, NOS
+    Version: 1
+    Value: Male reproductive system cancer, NOS
     Definition: Male reproductive system cancer, NOS
   Penile cancer, NOS:
     Origin: CTEP-SDC
     Code: '10034330'
-    Version: "1"
+    Version: 1
     Value: Penile cancer, NOS
     Definition: Penile cancer, NOS
   Penile squamous carcinoma (epidermoid):
     Origin: CTEP-SDC
     Code: '10059631'
-    Version: "1"
-    Value: Penile squamous car.(epidermoid)
+    Version: 1
+    Value: Penile squamous carcinoma (epidermoid)
     Definition: Penile squamous carcinoma (epidermoid)
   Penile adenocarcinoma:
     Origin: CTEP-SDC
     Code: '90600236'
-    Version: "1"
+    Version: 1
     Value: Penile adenocarcinoma
     Definition: Penile adenocarcinoma
   Prostate cancer, NOS:
     Origin: CTEP-SDC
     Code: '10036910'
-    Version: "1"
+    Version: 1
     Value: Prostate cancer, NOS
     Definition: Prostate cancer, NOS
   Prostate intraepithelial neoplasia (PIN):
     Origin: CTEP-SDC
     Code: '10036912'
-    Version: "1"
-    Value: Prostate intraepithelial neopl.
+    Version: 1
+    Value: Prostate intraepithelial neoplasia (PIN)
     Definition: Prostate intraepithelial neoplasia (PIN)
   Testicular cancer (excluding germ cell or trophoblastic cancer):
     Origin: CTEP-SDC
     Code: '10043342'
-    Version: "1"
-    Value: Testicular ca. (no germ/tropho.)
+    Version: 1
+    Value: Testicular cancer (excluding germ cell or trophoblastic cancer)
     Definition: Testicular cancer (excluding germ cell or trophoblastic cancer)
   Basal cell carcinoma:
     Origin: CTEP-SDC
     Code: '10004146'
-    Version: "1"
+    Version: 1
     Value: Basal cell carcinoma
     Definition: Basal cell carcinoma
   Melanoma:
     Origin: CTEP-SDC
     Code: '10053571'
-    Version: "1"
+    Version: 1
     Value: Melanoma
     Definition: Melanoma
   Merkel cell tumor:
     Origin: CTEP-SDC
     Code: '10029266'
-    Version: "1"
+    Version: 1
     Value: Merkel cell tumor
     Definition: Merkel cell tumor
   Skin cancer, NOS:
     Origin: CTEP-SDC
     Code: '10040811'
-    Version: "1"
+    Version: 1
     Value: Skin cancer, NOS
     Definition: Skin cancer, NOS
   Squamous cell carcinoma of the skin:
     Origin: CTEP-SDC
     Code: '10041834'
-    Version: "1"
-    Value: Squamous cell carcinoma - skin
+    Version: 1
+    Value: Squamous cell carcinoma of the skin
     Definition: Squamous cell carcinoma of the skin
   Alveolar soft part sarcoma:
     Origin: CTEP-SDC
     Code: '10001886'
-    Version: "1"
+    Version: 1
     Value: Alveolar soft part sarcoma
     Definition: Alveolar soft part sarcoma
   Fibrosarcoma (excluding infantile fibrosarcoma):
     Origin: CTEP-SDC
     Code: '10016637'
-    Version: "1"
-    Value: Fibrosarcoma - not infantile
+    Version: 1
+    Value: Fibrosarcoma (excluding infantile fibrosarcoma)
     Definition: Fibrosarcoma (excluding infantile fibrosarcoma)
   Leiomyosarcoma (excluding uterine leiomyosarcoma):
     Origin: CTEP-SDC
     Code: '10024193'
-    Version: "1"
-    Value: Leiomyosarcoma - not uterine
+    Version: 1
+    Value: Leiomyosarcoma (excluding uterine leiomyosarcoma)
     Definition: Leiomyosarcoma (excluding uterine leiomyosarcoma)
   Liposarcoma:
     Origin: CTEP-SDC
     Code: '10024631'
-    Version: "1"
+    Version: 1
     Value: Liposarcoma
     Definition: Liposarcoma
   Malignant fibrous histiocytoma:
     Origin: CTEP-SDC
     Code: '10025556'
-    Version: "1"
+    Version: 1
     Value: Malignant fibrous histiocytoma
     Definition: Malignant fibrous histiocytoma
   Malignant peripheral nerve sheath tumor:
     Origin: CTEP-SDC
     Code: '10026667'
-    Version: "1"
-    Value: Malig. periph. nerve sheath tum.
+    Version: 1
+    Value: Malignant peripheral nerve sheath tumor
     Definition: Malignant peripheral nerve sheath tumor
   Non-Rhabdomyosarcoma soft tissue sarcoma, NOS:
     Origin: CTEP-SDC
     Code: '10039494'
-    Version: "1"
-    Value: Non-Rhabdo. soft tissue sarcoma
+    Version: 1
+    Value: Non-Rhabdomyosarcoma soft tissue sarcoma, NOS
     Definition: Non-Rhabdomyosarcoma soft tissue sarcoma, NOS
   Synovial sarcoma:
     Origin: CTEP-SDC
     Code: '10042866'
-    Version: "1"
+    Version: 1
     Value: Synovial sarcoma
     Definition: Synovial sarcoma
   Gastrointestinal stromal tumor:
     Origin: CTEP-SDC
     Code: '10051066'
-    Version: "1"
+    Version: 1
     Value: Gastrointestinal stromal tumor
     Definition: Gastrointestinal stromal tumor
   Dermatofibrosarcoma:
     Origin: CTEP-SDC
     Code: '10057043'
-    Version: "1"
+    Version: 1
     Value: Dermatofibrosarcoma
     Definition: Dermatofibrosarcoma
   Desmoplastic small round cell tumor:
     Origin: CTEP-SDC
     Code: '10064587'
-    Version: "1"
-    Value: Desmoplas. small round cell tumor
+    Version: 1
+    Value: Desmoplastic small round cell tumor
     Definition: Desmoplastic small round cell tumor
   Infantile fibrosarcoma (congenital fibrosarcoma):
     Origin: CTEP-SDC
     Code: '10065859'
-    Version: "1"
-    Value: Infantile fibrosarcoma
+    Version: 1
+    Value: Infantile fibrosarcoma (congenital fibrosarcoma)
     Definition: Infantile fibrosarcoma (congenital fibrosarcoma)
   Clear cell sarcoma/Malignant melanoma of soft parts (excluding Clear cell sarcoma of the kidney):
     Origin: CTEP-SDC
     Code: '10065865'
-    Version: "1"
-    Value: Clear cell sarcoma - not kidney
+    Version: 1
+    Value: Clear cell sarcoma/Malignant melanoma of soft parts (excluding Clear cell
+      sarcoma of the kidney)
     Definition: Clear cell sarcoma/Malignant melanoma of soft parts (excluding Clear
       cell sarcoma of the kidney)
   Plexiform neurofibroma:
     Origin: CTEP-SDC
     Code: '10065866'
-    Version: "1"
+    Version: 1
     Value: Plexiform neurofibroma
     Definition: Plexiform neurofibroma
   Rhabdomyosarcoma, NOS:
     Origin: CTEP-SDC
     Code: '10039024'
-    Version: "1"
+    Version: 1
     Value: Rhabdomyosarcoma, NOS
     Definition: Rhabdomyosarcoma, NOS
   Alveolar rhabdomyosarcoma:
     Origin: CTEP-SDC
     Code: '10065867'
-    Version: "1"
+    Version: 1
     Value: Alveolar rhabdomyosarcoma
     Definition: Alveolar rhabdomyosarcoma
   Embryonal rhabdomyosarcoma:
     Origin: CTEP-SDC
     Code: '10065868'
-    Version: "1"
+    Version: 1
     Value: Embryonal rhabdomyosarcoma
     Definition: Embryonal rhabdomyosarcoma
   Soft tissue neoplasm, NOS:
     Origin: CTEP-SDC
     Code: '10061271'
-    Version: "1"
+    Version: 1
     Value: Soft tissue neoplasm, NOS
     Definition: Soft tissue neoplasm, NOS
   Transitional cell carcinoma of the urothelial tract:
     Origin: CTEP-SDC
     Code: '10044409'
-    Version: "1"
-    Value: Transitional cell car. - uroth.
+    Version: 1
+    Value: Transitional cell carcinoma of the urothelial tract
     Definition: Transitional cell carcinoma of the urothelial tract
   Urothelial tract/bladder cancer, NOS:
     Origin: CTEP-SDC
     Code: '10018192'
-    Version: "1"
-    Value: Urothelial/bladder cancer, NOS
+    Version: 1
+    Value: Urothelial tract/bladder cancer, NOS
     Definition: Urothelial tract/bladder cancer, NOS
