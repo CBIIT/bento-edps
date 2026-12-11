@@ -1486,3 +1486,93 @@ Terms:
     Version: "1"
     Value: Urothelial tract/bladder cancer, NOS
     Definition: Urothelial tract/bladder cancer, NOS
+  Censored:
+    Origin: caDSR
+    Code: 'C207035'
+    Version: "1"
+    Value: Censored
+    Definition: Points of data for which only partial information is known.
+  Insufficient Quantity:
+    Origin: caDSR
+    Code: 'C177690'
+    Version: "1"
+    Value: Insufficient Quantity
+    Definition: Conditions did not meet a quantitative measure necessary for testing or reporting.
+  Not Allowed To Collect:
+    Origin: caDSR
+    Code: 'C141478'
+    Version: "1"
+    Value: Not Allowed To Collect
+    Definition: An indicator that specifies that a collection event was not permitted.
+  Not Applicable:
+    Origin: caDSR
+    Code: 'C48660'
+    Version: "1"
+    Value: Not Applicable
+    Definition: Determination of a value is not relevant in the current context.
+  Not Asked:
+    Origin: caDSR
+    Code: 'C80217'
+    Version: "1"
+    Value: Not Asked
+    Definition: No inquiry was made to gather this information.
+  Not Assessed:
+    Origin: caDSR
+    Code: 'C139527'
+    Version: "1"
+    Value: Not Assessed
+    Definition: Indicates that an assessment was not performed.
+  Not Available:
+    Origin: caDSR
+    Code: 'C126101'
+    Version: "1"
+    Value: Not Available
+    Definition: The desired information is not available.
+  Not Evaluable:
+    Origin: caDSR
+    Code: 'C62222'
+    Version: "1"
+    Value: Not Evaluable
+    Definition: Unable to be evaluated.
+  Not Otherwise Specified:
+    Origin: caDSR
+    Code: 'C19594'
+    Version: "1"
+    Value: Not Otherwise Specified
+    Definition: Not characterized in any other way.
+  Not Reported:
+    Origin: caDSR
+    Code: 'C43234'
+    Version: "1"
+    Value: Not Reported
+    Definition: Not provided or available.
+  Not Specified:
+    Origin: caDSR
+    Code: 'C38046'
+    Version: "1"
+    Value: Not Specified
+    Definition: Not stated explicitly or in detail.
+  Response Declined:
+    Origin: caDSR
+    Code: 'C51024'
+    Version: "1"
+    Value: Response Declined
+    Definition: Used to indicate when a respondent makes a decision to not answer a question.
+  Technical Problem:
+    Origin: caDSR
+    Code: 'C49633'
+    Version: "1"
+    Value: Technical Problem
+    Definition: A problem with some technical aspect of a clinical study, usually related to an instrument.
+  Temporarily Unavailable:
+    Origin: caDSR
+    Code: 'C150903'
+    Version: "1"
+    Value: Temporarily Unavailable
+    Definition: Information is not available currently but expected to be made available in the near future.
+  Unknown:
+    Origin: caDSR
+    Code: 'C17998'
+    Version: "1"
+    Value: Unknown
+    Definition: Not known, observed, recorded; or reported as unknown by the data contributor.
