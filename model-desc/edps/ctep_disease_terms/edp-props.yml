@@ -260,3 +260,18 @@ PropDefinitions:
       - Soft tissue neoplasm, NOS
       - Transitional cell carcinoma of the urothelial tract
       - Urothelial tract/bladder cancer, NOS
+      - Censored
+      - Insufficient Quantity
+      - Not Allowed To Collect  
+      - Not Applicable
+      - Not Asked
+      - Not Assessed
+      - Not Available
+      - Not Evaluable
+      - Not Otherwise Specified
+      - Not Reported
+      - Not Specified
+      - Response Declined 
+      - Technical Problem 
+      - Temporarily Unavailable
+      - Unknown
