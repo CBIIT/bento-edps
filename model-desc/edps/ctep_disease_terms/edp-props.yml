@@ -8,7 +8,7 @@ PropDefinitions:
       - Origin: CRDC
         Definition: Official list of CTEP disease terms
         Code: CRDC0010
-        Version: '1'
+        Version: '2'
         Value: Official list of CTEP disease terms
     Enum:
       - AIDS-related cervical cancer
